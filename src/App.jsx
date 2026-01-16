@@ -1,145 +1,111 @@
-export default function GetJuMovinWebsite() {
+export default function App() {
   return (
     <div className="min-h-screen bg-white text-black font-sans">
-      {/* Hero Section */}
-      <section className="bg-[#8EC9E6] text-black py-20 px-6 text-center">
-        <div className="flex justify-center mb-6">
-          <img
-            src="/Final_GetJuMovin_1c-removebg-preview.png"
-            alt="GETJUMOVIN logo"
-            className="h-32 md:h-40"
-          />
-        </div>
-        <h1 className="text-4xl md:text-6xl font-bold mb-2">GETJUMOVIN</h1>
-        <p className="text-xl font-semibold mb-4">TRAIN LIKE AN ATHLETE</p>
-        <p className="text-lg md:text-xl max-w-2xl mx-auto">
-          Build strength, resilience, and confidence — online or in person.
+      {/* HERO */}
+      <section className="bg-[#8EC9E6] py-20 px-6 text-center">
+        <img
+          src="/Final_GetJuMovin_1c-removebg-preview.png"
+          alt="GETJUMOVIN logo"
+          className="h-32 md:h-40 mx-auto mb-6"
+        />
+        <h1 className="text-4xl md:text-6xl font-bold">GETJUMOVIN</h1>
+        <p className="text-xl font-semibold mt-2">TRAIN LIKE AN ATHLETE</p>
+        <p className="mt-4 text-lg max-w-2xl mx-auto">
+          Strength. Speed. Resilience. In-person & online training built for real performance.
         </p>
-        <p className="mt-2 text-sm uppercase tracking-wide">Serving NJ + Online</p>
-        
+        <p className="mt-2 text-sm uppercase tracking-wide">
+          Serving NJ + Online
+        </p>
       </section>
 
-      {/* Pricing Section */}
+      {/* FREE CONSULT */}
+      <section className="py-16 px-6 bg-gray-50 text-center">
+        <h2 className="text-3xl font-bold mb-4">Free Consultation</h2>
+        <p className="mb-6 text-lg max-w-xl mx-auto">
+          Let’s talk goals, injuries, and how to get you training like an athlete again.
+        </p>
+        <a
+          href="https://calendly.com/your-link"
+          target="_blank"
+          className="inline-block bg-black text-white px-8 py-3 rounded-2xl font-semibold"
+        >
+          Book Free Consultation
+        </a>
+      </section>
+
+      {/* PRICING */}
+      <section className="py-16 px-6">
+        <h2 className="text-3xl font-bold text-center mb-10">Pricing & Packages</h2>
+        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+          <div className="bg-gray-50 p-6 rounded-2xl shadow text-center">
+            <h3 className="text-xl font-semibold">1-on-1 Training</h3>
+            <p className="text-3xl font-bold my-4">Up to $150</p>
+            <p>In-person sessions</p>
+          </div>
+          <div className="bg-gray-50 p-6 rounded-2xl shadow text-center">
+            <h3 className="text-xl font-semibold">Online Program</h3>
+            <p className="text-3xl font-bold my-4">$400</p>
+            <p>Custom training plan</p>
+          </div>
+          <div className="bg-gray-50 p-6 rounded-2xl shadow text-center">
+            <h3 className="text-xl font-semibold">Live Virtual</h3>
+            <p className="text-3xl font-bold my-4">$100</p>
+            <p>Per session</p>
+          </div>
+        </div>
+      </section>
+
+      {/* SMALL GROUP */}
       <section className="py-16 px-6 bg-gray-50">
-        <div className="max-w-4xl mx-auto mb-12 text-center bg-white p-8 rounded-2xl shadow">
-          <h3 className="text-2xl font-bold mb-3">Free Consultation</h3>
-          <p className="text-lg mb-6">
-            Not sure where to start? Book a free consultation to discuss your goals, injury history,
-            and the best training plan for you.
+        <h2 className="text-3xl font-bold text-center mb-10">
+          Small Group Training (3–4 Athletes)
+        </h2>
+        <div className="max-w-4xl mx-auto bg-white p-8 rounded-2xl shadow text-center">
+          <p className="text-lg mb-4">
+            $75 per athlete · Reserve your spot for $15
+          </p>
+          <p className="mb-6">
+            Performance-based training focused on strength, speed, and durability.
           </p>
           <a
             href="https://calendly.com/your-link"
             target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block bg-black text-white px-8 py-3 rounded-2xl shadow"
+            className="bg-black text-white px-8 py-3 rounded-2xl font-semibold"
           >
-            Book Free Consultation
+            Book Your Spot
           </a>
         </div>
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold mb-10 text-center">Pricing & Packages</h2>
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="bg-white p-6 rounded-2xl shadow text-center">
-              <h3 className="text-xl font-semibold mb-2">1-on-1 Training</h3>
-              <p className="text-3xl font-bold mb-4">Up to $150</p>
-              <p className="text-gray-700">Per session · In-person</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl shadow text-center">
-              <h3 className="text-xl font-semibold mb-2">Online Program</h3>
-              <p className="text-3xl font-bold mb-4">$400</p>
-              <p className="text-gray-700">Customized training program</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl shadow text-center">
-              <h3 className="text-xl font-semibold mb-2">Live Virtual Training</h3>
-              <p className="text-3xl font-bold mb-4">$100</p>
-              <p className="text-gray-700">Per live session</p>
-            </div>
+      </section>
+
+      {/* TESTIMONIALS */}
+      <section className="py-16 px-6">
+        <h2 className="text-3xl font-bold text-center mb-10">Athlete Results</h2>
+        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+          <div className="bg-gray-50 p-6 rounded-2xl shadow">
+            <p className="italic">
+              “Stronger, faster, and pain-free for the first time in years.”
+            </p>
+          </div>
+          <div className="bg-gray-50 p-6 rounded-2xl shadow">
+            <p className="italic">
+              “The structure brought the athlete mindset back.”
+            </p>
+          </div>
+          <div className="bg-gray-50 p-6 rounded-2xl shadow">
+            <p className="italic">
+              “Confidence and performance rebuilt after injury.”
+            </p>
           </div>
         </div>
       </section>
 
-      {/* Schedule Preview Section */}
-      <section className="py-16 px-6 bg-gray-50">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold mb-10 text-center">Small Group Training Schedule</h2>
-          <div className="grid md:grid-cols-3 gap-6 text-center">
-            <div className="bg-white p-6 rounded-2xl shadow">
-              <h3 className="text-xl font-semibold mb-2">Monday</h3>
-              <p className="text-lg">Small Group Strength</p>
-              <p className="text-sm text-gray-600">6:00 PM – 7:00 PM</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl shadow">
-              <h3 className="text-xl font-semibold mb-2">Wednesday</h3>
-              <p className="text-lg">Speed & Conditioning</p>
-              <p className="text-sm text-gray-600">6:00 PM – 7:00 PM</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl shadow">
-              <h3 className="text-xl font-semibold mb-2">Saturday</h3>
-              <p className="text-lg">Athlete Performance</p>
-              <p className="text-sm text-gray-600">10:00 AM – 11:00 AM</p>
-            </div>
-          </div>
-          <p className="text-center mt-6 text-sm text-gray-600">
-            Small group sessions are capped at 4 athletes. Reserve your spot in advance.
-          </p>
-          <div className="mt-6 flex justify-center">
-            <a
-              href="https://calendly.com/your-link"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-black text-white px-8 py-3 rounded-2xl shadow font-semibold"
-            >
-              Book Your Spot
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials Section */}
-      <section className="py-16 px-6 bg-white">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl font-bold mb-10 text-center">Athlete Results</h2>
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="bg-gray-50 p-6 rounded-2xl shadow">
-              <p className="italic mb-4">"I’m stronger, faster, and pain-free for the first time in years. GETJUMOVIN helped me train smart again."</p>
-              <p className="font-semibold">— Former College Athlete</p>
-            </div>
-            <div className="bg-gray-50 p-6 rounded-2xl shadow">
-              <p className="italic mb-4">"The structure and accountability changed everything. I feel like an athlete again."</p>
-              <p className="font-semibold">— Busy Professional</p>
-            </div>
-            <div className="bg-gray-50 p-6 rounded-2xl shadow">
-              <p className="italic mb-4">"After multiple injuries, I didn’t think I’d train hard again. This program rebuilt my confidence."</p>
-              <p className="font-semibold">— Injury Comeback Client</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Who It's For */}
-      <section className="py-16 px-6 max-w-5xl mx-auto">
-        <h2 className="text-3xl font-bold mb-6">Who This Is For</h2>
-        <ul className="list-disc pl-6 text-lg space-y-2">
-          <li>Athletes looking to improve performance</li>
-          <li>Former athletes getting back into elite shape</li>
-          <li>Busy professionals who want structured training</li>
-          <li>Individuals recovering from injuries and setbacks</li>
-        </ul>
-      </section>
-
-      {/* Contact Section */}
-      <section className="bg-black text-white py-16 px-6">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-4">Get Started</h2>
-          <p className="mb-6 text-lg">Ready to get moving? Reach out and let’s build your plan.</p>
-          <p className="text-lg">📧 GETJUMOVIN@gmail.com</p>
-          <p className="text-lg">📞 609-533-9081</p>
-        </div>
-      </section>
-
-      {/* Footer */}
-      <footer className="py-6 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} GETJUMOVIN. All rights reserved.
+      {/* FOOTER */}
+      <footer className="bg-black text-white py-10 text-center">
+        <p>📧 getjumovin@gmail.com</p>
+        <p>📞 609-533-9081</p>
+        <p className="mt-4 text-sm">
+          © {new Date().getFullYear()} GETJUMOVIN
+        </p>
       </footer>
     </div>
   );
